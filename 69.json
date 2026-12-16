@@ -44,6 +44,87 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
+    },
+    {
+      "name": "ASMRHoney声优┃🔞",
+      "key": "ASMRHoney声优",
+      "type": 3,
+      "api": "./py/[瑟影]ASMRHoney声优.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "R星精选┃🔞",
+      "key": "R星精选",
+      "type": 3,
+      "api": "./py/[瑟影]R星精选.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "福音影视┃🔞",
+      "key": "福音影视",
+      "type": 3,
+      "api": "./py/[瑟影]福音影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "换妻网┃🔞",
+      "key": "换妻网",
+      "type": 3,
+      "api": "./py/[瑟影]换妻网.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "91社区┃🔞",
+      "key": "91社区",
+      "type": 3,
+      "api": "./py/[瑟影]91社区.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "黄瓜视频┃🔞",
+      "key": "黄瓜视频",
+      "type": 3,
+      "api": "./py/[瑟影]黄瓜视频.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "四虎影院┃🔞",
+      "key": "四虎影院",
+      "type": 3,
+      "api": "./py/[瑟影]四虎影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "香肠派对┃🔞",
+      "key": "香肠派对",
+      "type": 3,
+      "api": "./py/[瑟影]香肠派对.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "猪猪网┃🔞",
+      "key": "猪猪网",
+      "type": 3,
+      "api": "./py/[瑟影]猪猪网.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
     }
   ]
 }
